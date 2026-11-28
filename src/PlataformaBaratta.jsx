@@ -3439,8 +3439,8 @@ const handleGenerateReport = async () => {
 
               const rate = (hits / totalQ) * 100;
               let perfText = `Bom aproveitamento (${rate.toFixed(0)}%)`;
-              let priority = 'Manutenção';
-              let priorityReason = 'Bom domínio do capítulo, focar em manutenção.';
+              let priority = 'Bom';
+              let priorityReason = 'Bom domínio do capítulo, focar em revisar.';
 
               if (rate < 60) {
                 perfText = `Atenção necessária (${rate.toFixed(0)}% de acertos)`;
@@ -3465,8 +3465,6 @@ const handleGenerateReport = async () => {
                 subject: bookTitle,
                 topic: t.name,
                 schoolPerformance: perfText,
-                enemRelevance: `Relevância: ${t.relevance || 'Média'}`,
-                enemJustification: 'Classificação de importância definida no cronograma de livros.',
                 priorityLevel: priority,
                 priorityReason: priorityReason
               });
@@ -3572,7 +3570,7 @@ const handleGenerateReport = async () => {
       Object.values(topicStats).forEach((item) => {
         const rate = item.totalQ > 0 ? (item.correctQ / item.totalQ) * 100 : 50;
         let perfText = `Bom aproveitamento (${rate.toFixed(0)}%)`;
-        let priority = 'Manutenção';
+        let priority = 'Bom';
 
         if (rate < 60) {
           perfText = `Atenção necessária (${rate.toFixed(0)}%)`;
@@ -3599,7 +3597,7 @@ const handleGenerateReport = async () => {
           enemRelevance: 'Alta (Estimativa INEP)',
           enemJustification: 'Conteúdo de alta incidência nas matrizes de competências do ENEM.',
           priorityLevel: priority,
-          priorityReason: rate < 60 ? 'Déficit no histórico escolar cruzado com alta recorrência.' : 'Bom domínio, focar em manutenção.'
+          priorityReason: rate < 60 ? 'Déficit no histórico escolar cruzado com alta recorrência.' : 'Bom domínio, focar em revisar.'
         });
       });
 
