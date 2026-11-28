@@ -3594,8 +3594,6 @@ const handleGenerateReport = async () => {
           subject: item.subject,
           topic: item.topic,
           schoolPerformance: perfText,
-          enemRelevance: 'Alta (Estimativa INEP)',
-          enemJustification: 'Conteúdo de alta incidência nas matrizes de competências do ENEM.',
           priorityLevel: priority,
           priorityReason: rate < 60 ? 'Déficit no histórico escolar cruzado com alta recorrência.' : 'Bom domínio, focar em revisar.'
         });
