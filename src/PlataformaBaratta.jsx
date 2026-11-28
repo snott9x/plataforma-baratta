@@ -3883,7 +3883,6 @@ const handleGenerateReport = async () => {
                       <tr className="bg-slate-50 dark:bg-white/5 border-b border-slate-200 dark:border-white/10 text-slate-500 uppercase">
                         <th className="py-3 px-3">Matéria / Conteúdo</th>
                         <th className="py-3 px-3">Desempenho Escolar</th>
-                        <th className="py-3 px-3">Relevância ENEM</th>
                         <th className="py-3 px-3">Prioridade</th>
                         <th className="py-3 px-3">Justificativa Técnica</th>
                       </tr>
