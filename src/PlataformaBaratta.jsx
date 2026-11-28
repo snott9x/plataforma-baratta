@@ -3439,8 +3439,8 @@ const handleGenerateReport = async () => {
 
               const rate = (hits / totalQ) * 100;
               let perfText = `Bom aproveitamento (${rate.toFixed(0)}%)`;
-              let priority = 'Bom';
-              let priorityReason = 'Bom domínio do capítulo, focar em revisar.';
+              let priority = 'Manutenção';
+              let priorityReason = 'Bom domínio do capítulo, focar em manutenção.';
 
               if (rate < 60) {
                 perfText = `Atenção necessária (${rate.toFixed(0)}% de acertos)`;
@@ -3465,6 +3465,8 @@ const handleGenerateReport = async () => {
                 subject: bookTitle,
                 topic: t.name,
                 schoolPerformance: perfText,
+                enemRelevance: `Relevância: ${t.relevance || 'Média'}`,
+                enemJustification: 'Classificação de importância definida no cronograma de livros.',
                 priorityLevel: priority,
                 priorityReason: priorityReason
               });
@@ -3570,7 +3572,7 @@ const handleGenerateReport = async () => {
       Object.values(topicStats).forEach((item) => {
         const rate = item.totalQ > 0 ? (item.correctQ / item.totalQ) * 100 : 50;
         let perfText = `Bom aproveitamento (${rate.toFixed(0)}%)`;
-        let priority = 'Bom';
+        let priority = 'Manutenção';
 
         if (rate < 60) {
           perfText = `Atenção necessária (${rate.toFixed(0)}%)`;
@@ -3594,8 +3596,10 @@ const handleGenerateReport = async () => {
           subject: item.subject,
           topic: item.topic,
           schoolPerformance: perfText,
+          enemRelevance: 'Alta (Estimativa INEP)',
+          enemJustification: 'Conteúdo de alta incidência nas matrizes de competências do ENEM.',
           priorityLevel: priority,
-          priorityReason: rate < 60 ? 'Déficit no histórico escolar cruzado com alta recorrência.' : 'Bom domínio, focar em revisar.'
+          priorityReason: rate < 60 ? 'Déficit no histórico escolar cruzado com alta recorrência.' : 'Bom domínio, focar em manutenção.'
         });
       });
 
@@ -3881,6 +3885,7 @@ const handleGenerateReport = async () => {
                       <tr className="bg-slate-50 dark:bg-white/5 border-b border-slate-200 dark:border-white/10 text-slate-500 uppercase">
                         <th className="py-3 px-3">Matéria / Conteúdo</th>
                         <th className="py-3 px-3">Desempenho Escolar</th>
+                        <th className="py-3 px-3">Relevância ENEM</th>
                         <th className="py-3 px-3">Prioridade</th>
                         <th className="py-3 px-3">Justificativa Técnica</th>
                       </tr>
