@@ -1773,7 +1773,7 @@ function DashboardTab({
                 Central de Inteligência Acadêmica • {selectedYear}
               </span>
               <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-slate-100 mt-1">
-                Visão Geral de Desempenho
+                Bem-vindo!
               </h1>
             </div>
             <button
