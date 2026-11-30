@@ -1853,7 +1853,7 @@ function DashboardTab({
             Média Geral ({selectedYear})
           </span>
           <div className="mt-2 flex items-baseline justify-between">
-            <span className="text-3xl font-bold tracking-tight text-slate-25000 dark:text-white tabular-nums">
+            <span className="text-4xl font-bold tracking-tight text-slate-25000 dark:text-white tabular-nums">
               {formatScore(metrics.generalAvg)}
             </span>
             {generalBand && (
@@ -1864,7 +1864,7 @@ function DashboardTab({
               </span>
             )}
           </div>
-          <p className="text-xs text-slate-600 mt-2">
+          <p className="text-xs text-slate-600 mt-1">
        
           </p>
         </AppleCard>
