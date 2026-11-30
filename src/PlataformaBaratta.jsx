@@ -1939,7 +1939,7 @@ function DashboardTab({
                 Evolução de Notas (P1 a P6)
               </h3>
               <p className="text-xs text-slate-500 dark:text-slate-400">
-                Média geral por ciclo de avaliação em {selectedYear}
+             
               </p>
             </div>
           </div>
@@ -1953,7 +1953,7 @@ function DashboardTab({
                 Médias Trimestrais
               </h3>
               <p className="text-xs text-slate-500 dark:text-slate-400">
-                Consolidado por trimestre letivo
+            
               </p>
             </div>
           </div>
