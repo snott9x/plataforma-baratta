@@ -5065,7 +5065,7 @@ function RankingTab({ exams, subjects, bandLabels, selectedYear }) {
               {/* 2º Lugar (Prata) */}
               {top3Subjects[1] && (
                 <div className="relative p-6 rounded-2xl bg-gradient-to-b from-slate-100 to-slate-200/60 dark:from-white/[0.07] dark:to-white/[0.02] border-2 border-slate-300 dark:border-white/20 shadow-md flex flex-col justify-between order-2 md:order-1 h-44">
-                  <div className="absolute -top-4 left-6 px-3 py-1 rounded-xl bg-slate-300 dark:bg-white/20 text-slate-800 dark:text-white font-black text-xs flex items-center justify-center gap-1.5 shadow">
+                  <div className="absolute -top-6 left-6 px-3 py-1 rounded-xl bg-slate-300 dark:bg-white/20 text-slate-800 dark:text-white font-black text-xs flex items-center justify-center gap-1.5 shadow">
                     <span>🥈</span> <span>2º</span>
                   </div>
                   <div className="mt-3">
@@ -5105,7 +5105,7 @@ function RankingTab({ exams, subjects, bandLabels, selectedYear }) {
               {/* 3º Lugar (Bronze) */}
               {top3Subjects[2] && (
                 <div className="relative p-6 rounded-2xl bg-gradient-to-b from-amber-500/10 to-amber-500/5 dark:from-amber-500/20 dark:to-white/[0.02] border-2 border-amber-500/40 shadow-md flex flex-col justify-between order-3 h-40">
-                  <div className="absolute -top-4 left-6 px-3 py-1 rounded-xl bg-amber-500/30 text-amber-800 dark:text-amber-300 font-black text-xs flex items-center justify-center gap-1.5 shadow">
+                  <div className="absolute -top-6 left-6 px-3 py-1 rounded-xl bg-amber-500/30 text-amber-800 dark:text-amber-300 font-black text-xs flex items-center justify-center gap-1.5 shadow">
                     <span>🥉</span> <span>3º</span>
                   </div>
                   <div className="mt-3">
