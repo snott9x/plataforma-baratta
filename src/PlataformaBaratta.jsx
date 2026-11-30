@@ -5025,7 +5025,7 @@ function RankingTab({ exams, subjects, bandLabels, selectedYear }) {
               Ranking Acumulado
             </h1>
             <p className="text-xs text-slate-400 mt-0.5">
-              Calculado sobre todas as avaliações já registradas em cada matéria (soma das notas / quantidade de provas).
+             
             </p>
           </div>
         </div>
