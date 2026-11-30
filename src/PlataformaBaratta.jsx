@@ -1847,9 +1847,9 @@ function DashboardTab({
       </div>
 
      {/* LINHA 2: MÉDIA GERAL E MELHOR ÁREA (ESTICADOS) */}
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
         <AppleCard>
-          <span className="text-xs font-medium text-slate-600 dark:text-slate-600">
+          <span className="text-xs font-medium text-slate-600 dark:text-slate-400">
             Média Geral ({selectedYear})
           </span>
           <div className="mt-2 flex items-baseline justify-between">
