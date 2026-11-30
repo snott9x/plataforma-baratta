@@ -1853,12 +1853,12 @@ function DashboardTab({
             Média Geral ({selectedYear})
           </span>
           <div className="mt-2 flex items-baseline justify-between">
-            <span className="text-3xl font-bold tracking-tight text-slate-1500 dark:text-white tabular-nums">
+            <span className="text-3xl font-bold tracking-tight text-slate-2500 dark:text-white tabular-nums">
               {formatScore(metrics.generalAvg)}
             </span>
             {generalBand && (
               <span
-                className={`text-xs font-semibold px-2.5 py-0.5 rounded-full border ${generalBand.badgeClass}`}
+                className={`text-xs font-semibold px-2.5 py-1.5 rounded-full border ${generalBand.badgeClass}`}
               >
                 {generalBand.label}
               </span>
