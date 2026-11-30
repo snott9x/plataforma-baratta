@@ -4789,7 +4789,7 @@ const handleToggleTopic = async (topicId) => {
         awardXp('book_topic_complete', 'Estudo de Livro (Matemática)', topicId, 5);
       }
 
-      if (showToast) showToast('Tópico concluído! +5 XP na conta 🚀', 'success');
+      if (showToast) showToast('Tópico concluído! +10 XP na conta 🚀', 'success');
     }
 
     setCompletedTopics(updatedCompleted);
@@ -4900,7 +4900,7 @@ return (
                         : 'bg-blue-950/40 text-slate-300 hover:bg-[#007AFF]/20 border border-blue-900/40 hover:border-[#007AFF]/60'
                     }`}
                   >
-                    {isCompleted ? 'Concluído (+5 XP)' : 'Marcar Concluído'}
+                    {isCompleted ? 'Concluído (+10 XP)' : 'Marcar Concluído'}
                   </button>
                 </div>
                 
