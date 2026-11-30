@@ -1880,7 +1880,7 @@ function DashboardTab({
                   ? [...metrics.areaStats].filter(a => a.avg !== null).sort((a, b) => b.avg - a.avg)[0].area
                   : '—'}
               </div>
-              <p className="text-xs text-slate-400 mt-1">Maior desempenho agrupado no ENEM</p>
+              <p className="text-xs text-slate-400 mt-1"></p>
             </div>
             <div className="text-sm font-semibold text-emerald-600 dark:text-emerald-400 shrink-0">
               {metrics.areaStats && metrics.areaStats.filter(a => a.avg !== null).length > 0
@@ -1902,7 +1902,7 @@ function DashboardTab({
               <div className="text-lg font-bold text-slate-900 dark:text-white truncate">
                 {metrics.bestSubject ? metrics.bestSubject.subject.name : '—'}
               </div>
-              <p className="text-xs text-slate-400 mt-1">Maior desempenho acumulado no ano</p>
+              <p className="text-xs text-slate-400 mt-1"></p>
             </div>
             <div className="text-sm font-semibold text-emerald-600 dark:text-emerald-400 shrink-0">
               {metrics.bestSubject ? `Média ${formatScore(metrics.bestSubject.annualAvg)}` : 'Sem dados'}
@@ -1919,7 +1919,7 @@ function DashboardTab({
               <div className="text-lg font-bold text-slate-900 dark:text-white truncate">
                 {metrics.worstSubject ? metrics.worstSubject.subject.name : '—'}
               </div>
-              <p className="text-xs text-slate-400 mt-1">Prioridade de acompanhamento</p>
+              <p className="text-xs text-slate-400 mt-1"></p>
             </div>
             <div className="text-sm font-semibold text-amber-600 dark:text-amber-400 shrink-0">
               {metrics.worstSubject
