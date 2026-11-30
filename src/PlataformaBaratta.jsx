@@ -1832,7 +1832,7 @@ function DashboardTab({
                 onClick={onLoadDemo}
                 className="text-xs font-medium text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white underline"
               >
-                Carregar exemplo
+             
               </button>
             ) : (
               <button
