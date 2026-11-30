@@ -2345,7 +2345,7 @@ const handleAiOrganizeMapping = () => {
 
             <div>
               <label className="block text-xs font-medium text-slate-500 mb-1">
-                Prova (Trimestre Automático)
+                Prova 
               </label>
               <select
                 value={examCode}
@@ -2362,7 +2362,7 @@ const handleAiOrganizeMapping = () => {
 
             <div>
               <label className="block text-xs font-medium text-slate-500 mb-1">
-                Nota Final (0 a 100) *
+                Nota Final 
               </label>
               <input
                 type="number"
@@ -4726,10 +4726,10 @@ function BooksTab({ selectedYear, showToast, savePreferences, awardXp, user, db,
   const getRelevanceStyle = (relevance) => {
     switch (relevance) {
       case 'Muito Alta':
-        return 'bg-emerald-500/15 text-emerald-400 border-emerald-500/40 shadow-[0_0_10px_rgba(16,185,129,0.2)] font-bold';
-      case 'Média':
-        return 'bg-amber-500/10 text-amber-400 border-amber-500/30';
+       return 'bg-amber-500/10 text-amber-400 border-amber-500/30';
       case 'Alta':
+         return 'bg-emerald-500/15 text-emerald-400 border-emerald-500/40 shadow-[0_0_10px_rgba(16,185,129,0.2)] font-bold';
+      case 'Média':
         return 'bg-sky-500/10 text-sky-400 border-sky-500/30';
       case 'Baixa':
         return 'bg-zinc-200/10 text-white border-zinc-200/30 font-semibold';
