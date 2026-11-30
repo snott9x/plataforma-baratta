@@ -2549,7 +2549,7 @@ const handleAiOrganizeMapping = () => {
                       className="p-3.5 rounded-xl border border-slate-200/80 dark:border-white/10 bg-white dark:bg-[#161618] space-y-3"
                     >
                       <div className="grid grid-cols-1 sm:grid-cols-12 gap-2.5 items-end">
-                        <div className="sm:col-span-4">
+                        <div className="sm:col-span-3">
                           <label className="block text-[11px] text-slate-400 mb-1">Conteúdo</label>
                           <input
                             type="text"
@@ -2559,7 +2559,7 @@ const handleAiOrganizeMapping = () => {
                             className="w-full rounded-lg border border-slate-200 dark:border-white/10 bg-slate-50 dark:bg-white/5 px-2.5 py-1.5 text-xs font-medium"
                           />
                         </div>
-                        <div className="sm:col-span-3">
+                        <div className="sm:col-span-2">
                           <label className="block text-[11px] text-slate-400 mb-1">Subtópico</label>
                           <input
                             type="text"
@@ -2568,6 +2568,18 @@ const handleAiOrganizeMapping = () => {
                             placeholder="Ex.: Termo geral"
                             className="w-full rounded-lg border border-slate-200 dark:border-white/10 bg-slate-50 dark:bg-white/5 px-2.5 py-1.5 text-xs"
                           />
+                        </div>
+                        <div className="sm:col-span-2">
+                          <label className="block text-[11px] text-slate-400 mb-1">Relevância ENEM</label>
+                          <select
+                            value={row.enemRelevance || 'Média'}
+                            onChange={(e) => handleUpdateTopicRow(idx, 'enemRelevance', e.target.value)}
+                            className="w-full rounded-lg border border-slate-200 dark:border-white/10 bg-slate-50 dark:bg-white/5 px-2 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200"
+                          >
+                            <option value="Alta">Alta</option>
+                            <option value="Média">Média</option>
+                            <option value="Baixa">Baixa</option>
+                          </select>
                         </div>
                         <div className="sm:col-span-1">
                           <label className="block text-[11px] text-slate-400 mb-1">Questões</label>
