@@ -1790,7 +1790,7 @@ function DashboardTab({
               “{dailyQuote.text}”
             </p>
             <p className="text-xs text-slate-400 dark:text-slate-400 mt-1">
-              — {dailyQuote.author} • Reflexão do dia
+             Reflexão do dia
             </p>
           </div>
         </AppleCard>
