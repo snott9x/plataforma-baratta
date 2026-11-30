@@ -1858,7 +1858,7 @@ function DashboardTab({
             </span>
             {generalBand && (
               <span
-                className={`text-xs font-semibold px-2.5 py-1.5 rounded-full border ${generalBand.badgeClass}`}
+                className={`text-xs font-semibold px-2.5 py-2 rounded-full border ${generalBand.badgeClass}`}
               >
                 {generalBand.label}
               </span>
