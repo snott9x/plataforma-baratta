@@ -329,14 +329,14 @@ const DEFAULT_XP_CONFIG = {
 };
 
 const XP_LEVELS = [
-  { level: 1, name: 'Bronze', minXp: 0 },
-  { level: 2, name: 'Prata', minXp: 1000 },
-  { level: 3, name: 'Ouro', minXp: 2000 },
-  { level: 4, name: 'Platina', minXp: 2500 },
-  { level: 5, name: 'Diamante', minXp: 3000 },
-  { level: 6, name: 'Elite', minXp: 3500 },
-  { level: 7, name: 'Lenda', minXp: 4000 },
-  { level: 8, name: 'Surreal', minXp: 4200 }
+  { name: 'Bronze', minXp: 0 },
+  { name: 'Prata', minXp: 1000 },
+  { name: 'Ouro', minXp: 2000 },
+  { name: 'Platina', minXp: 2500 },
+  { name: 'Diamante', minXp: 3000 },
+  { name: 'Elite', minXp: 3500 },
+  { name: 'Lenda', minXp: 4000 },
+  { name: 'Surreal', minXp: 4200 }
 ];
 
 const TABS = [
