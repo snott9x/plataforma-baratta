@@ -1772,7 +1772,7 @@ function DashboardTab({
               <span className="text-xs font-semibold uppercase tracking-wider text-[#007AFF]">
                 Central de Inteligência Acadêmica • {selectedYear}
               </span>
-              <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-slate-100 mt-1">
+              <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-slate-100 mt-3">
                 Bem-vindo!
               </h1>
             </div>
