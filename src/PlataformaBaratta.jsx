@@ -4726,11 +4726,11 @@ function BooksTab({ selectedYear, showToast, savePreferences, awardXp, user, db,
   const getRelevanceStyle = (relevance) => {
     switch (relevance) {
       case 'Muito Alta':
-       return 'bg-amber-500/10 text-amber-400 border-amber-500/30';
+       return 'bg-sky-500/10 text-sky-400 border-sky-500/30';'bg-amber-500/10 text-amber-400 border-amber-500/30';
       case 'Alta':
          return 'bg-emerald-500/15 text-emerald-400 border-emerald-500/40 shadow-[0_0_10px_rgba(16,185,129,0.2)] font-bold';
       case 'Média':
-        return 'bg-sky-500/10 text-sky-400 border-sky-500/30';
+        return 'bg-amber-500/10 text-amber-400 border-amber-500/30';
       case 'Baixa':
         return 'bg-zinc-200/10 text-white border-zinc-200/30 font-semibold';
       case 'Muito Baixa':
@@ -4857,10 +4857,10 @@ return (
             <span className="w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_6px_rgba(52,211,153,0.6)]"></span> Muito Alta
           </span>
           <span className="flex items-center gap-1.5">
-            <span className="w-2 h-2 rounded-full bg-amber-400 shadow-[0_0_6px_rgba(251,191,36,0.6)]"></span> Média
+          <span className="w-2 h-2 rounded-full bg-[#007AFF] shadow-[0_0_6px_rgba(0,122,255,0.6)]"></span> Alta
           </span>
           <span className="flex items-center gap-1.5">
-            <span className="w-2 h-2 rounded-full bg-[#007AFF] shadow-[0_0_6px_rgba(0,122,255,0.6)]"></span> Alta
+            <span className="w-2 h-2 rounded-full bg-amber-400 shadow-[0_0_6px_rgba(251,191,36,0.6)]"></span> Média
           </span>
           <span className="flex items-center gap-1.5">
             <span className="w-2 h-2 rounded-full bg-slate-300"></span> Baixa
@@ -4903,7 +4903,16 @@ return (
                     {isCompleted ? 'Concluído (+10 XP)' : 'Marcar Concluído'}
                   </button>
                 </div>
-                
+                <div className="flex items-center gap-2">
+                    <span className="text-xs text-slate-400">Acertos:</span>
+                    <input
+                      type="number"
+                      value={t.hits || ''}
+                      onChange={(e) => handleTopicInput(t.id, 'hits', e.target.value)}
+                      placeholder="0"
+                      className="w-20 bg-[#07090e] border border-blue-900/40 rounded-lg px-2 py-1 text-xs text-slate-100 text-center focus:outline-none focus:border-[#007AFF]"
+                    />
+                  </div>  
                 <div className="flex flex-wrap items-center gap-4 pt-2 border-t border-blue-900/30">
                   <div className="flex items-center gap-2">
                     <span className="text-xs text-slate-400">Questões Feitas:</span>
@@ -4915,16 +4924,7 @@ return (
                       className="w-20 bg-[#07090e] border border-blue-900/40 rounded-lg px-2 py-1 text-xs text-slate-100 text-center focus:outline-none focus:border-[#007AFF]"
                     />
                   </div>
-                  <div className="flex items-center gap-2">
-                    <span className="text-xs text-slate-400">Acertos:</span>
-                    <input
-                      type="number"
-                      value={t.hits || ''}
-                      onChange={(e) => handleTopicInput(t.id, 'hits', e.target.value)}
-                      placeholder="0"
-                      className="w-20 bg-[#07090e] border border-blue-900/40 rounded-lg px-2 py-1 text-xs text-slate-100 text-center focus:outline-none focus:border-[#007AFF]"
-                    />
-                  </div>
+        
                 </div>
               </div>
             );
